@@ -4,8 +4,10 @@ VFK Plugin helps you to work with [Czech Cadastral Exchange Data Format](http://
 
 ## Usage
 
-First step is importing of data in VFK data format. During the import plugin creates database. This should take a few minutes. After successful import you can start searching according to these options:
-* persons,
+Firstly you have to import data in VFK format. During the import plugin creates database. This should take a few minutes. After successful import you can start searching according to these options:
+* authorized persons,
 * plots,
 * buildings,
 * objects.
+
+All results will be shown in main window. If you want to search all records of given option, let input fields empty and press `Hledej` button.
